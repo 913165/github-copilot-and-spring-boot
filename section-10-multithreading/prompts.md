@@ -111,7 +111,7 @@ When do I use volatile, AtomicInteger, synchronized? Write three rules that star
 ## 8. Case Study: Ticket Booking
 
 ```text
-Create TicketOffice, no main: 5 seats left as int and a method book(String name) that checks if there is a seat, sleeps 10 milliseconds, takes one seat and prints the name and the seats left, or prints the name and sold out. No protection. And BookingApp with a main method: 8 customers with these names book at the same time, each in one thread: Asha, Ben, Chloe, Dev, Ella, Farhan, Grace, Harish. Main waits for all and prints Seats left and the number.
+Create TicketOffice, no main: 5 seats left as int and a method book(String name) that checks if there is a seat, sleeps 10 milliseconds, takes one seat and prints the name and the seats left, or prints the name and sold out. No protection. And BookingApp with a main method: 8 customers with these names book at the same time, each in one thread: Amy, Ben, Chloe, Dan, Ella, Fiona, Grace, Harry. Main waits for all and prints Seats left and the number.
 ```
 
 ```text

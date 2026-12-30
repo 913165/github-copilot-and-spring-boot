@@ -4,8 +4,8 @@ public class BookingApp {
     public static void main(String[] args) throws InterruptedException {
         TicketOffice office = new TicketOffice();
         String[] names = {
-            "Asha", "Ben", "Chloe", "Dev",
-            "Ella", "Farhan", "Grace", "Harish"
+            "Amy", "Ben", "Chloe", "Dan",
+            "Ella", "Fiona", "Grace", "Harry"
         };
         Thread[] customers = new Thread[names.length];
         for (int i = 0; i < names.length; i++) {

@@ -1,13 +1,26 @@
 package threads;
 
+import java.util.concurrent.locks.ReentrantLock;
+
 public class LikeCounter {
     private int likes;
+    private final ReentrantLock lock = new ReentrantLock();
 
     public void add() {
-        likes++;
+        lock.lock();
+        try {
+            likes++;
+        } finally {
+            lock.unlock();
+        }
     }
 
     public int get() {
-        return likes;
+        lock.lock();
+        try {
+            return likes;
+        } finally {
+            lock.unlock();
+        }
     }
 }
