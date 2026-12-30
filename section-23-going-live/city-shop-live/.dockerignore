@@ -1,0 +1,4 @@
+*
+!target/
+target/*
+!target/city-shop.jar

@@ -1,0 +1,16 @@
+package com.cityshop;
+
+import java.io.IOException;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.List;
+import org.springframework.stereotype.Component;
+
+@Component
+public class PriceList {
+
+    public List<String> lines() throws IOException {
+        return Files.readAllLines(
+                Path.of("C:/Projects/city-shop/prices.csv"));
+    }
+}

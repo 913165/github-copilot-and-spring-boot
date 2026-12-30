@@ -1,0 +1,19 @@
+FROM eclipse-temurin:25-jdk AS extract
+WORKDIR /workspace
+COPY target/city-shop.jar city-shop.jar
+RUN java -Djarmode=tools -jar city-shop.jar extract --layers --destination extracted
+
+FROM eclipse-temurin:25-jre
+WORKDIR /app
+RUN groupadd --system cityshop \
+    && useradd --system --gid cityshop --home-dir /app cityshop \
+    && chown cityshop:cityshop /app
+
+COPY --from=extract /workspace/extracted/dependencies/ ./
+COPY --from=extract /workspace/extracted/spring-boot-loader/ ./
+COPY --from=extract /workspace/extracted/snapshot-dependencies/ ./
+COPY --from=extract /workspace/extracted/application/ ./
+
+USER cityshop
+EXPOSE 8080
+ENTRYPOINT ["java", "-jar", "city-shop.jar"]

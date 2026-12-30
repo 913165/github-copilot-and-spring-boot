@@ -1,0 +1,3 @@
+spring.application.name=city-shop
+logging.level.com.cityshop=INFO
+logging.structured.format.console=ecs
