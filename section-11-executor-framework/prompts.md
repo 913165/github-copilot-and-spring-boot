@@ -29,7 +29,7 @@ A ThreadPoolExecutor has 1 thread and a queue for 2 tasks. I submit 5 long tasks
 ## 3. Callable and Future
 
 ```text
-Create ExamCheck: a Callable returns the points of an exam after one second. Submit it for Manish 78 and for Olivia 91, print Waiting, then get both results from the Future and print them.
+Create ExamCheck: a Callable returns the points of an exam after one second. Submit it for Martin 78 and for Olivia 91, print Waiting, then get both results from the Future and print them.
 ```
 
 ```text
@@ -93,7 +93,7 @@ A program calls submit on a fixed pool with 2 threads and then main ends without
 ## 7. Case Study: Invoice Maker
 
 ```text
-Create a record Order with customer and amount as int, no main. And InvoiceMaker with a method makeInvoice(Order order) that takes 500 milliseconds and returns a String like INV Kavita Rs 1200, and throws an IllegalArgumentException with the text Amount is missing for and the customer when the amount is 0. And InvoiceApp with a main method: 6 orders: Kavita 1200, Oliver 850, Sanjay 0, Lucy 2300, Mohan 640, Peter 1990. A fixed pool with 3 threads. Submit all, then print each invoice or Problem: and the message. At the end print invoices made, problems, and the time in milliseconds.
+Create a record Order with customer and amount as int, no main. And InvoiceMaker with a method makeInvoice(Order order) that takes 500 milliseconds and returns a String like INV Karen Rs 1200, and throws an IllegalArgumentException with the text Amount is missing for and the customer when the amount is 0. And InvoiceApp with a main method: 6 orders: Karen 1200, Oliver 850, Simon 0, Lucy 2300, Mark 640, Peter 1990. A fixed pool with 3 threads. Submit all, then print each invoice or Problem: and the message. At the end print invoices made, problems, and the time in milliseconds.
 ```
 
 ```text

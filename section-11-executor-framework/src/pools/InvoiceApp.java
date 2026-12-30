@@ -9,9 +9,9 @@ import java.util.concurrent.Future;
 public class InvoiceApp {
     public static void main(String[] args) throws InterruptedException {
         List<Order> orders = List.of(
-                new Order("Kavita", 1200), new Order("Oliver", 850),
-                new Order("Sanjay", 0), new Order("Lucy", 2300),
-                new Order("Mohan", 640), new Order("Peter", 1990));
+                new Order("Karen", 1200), new Order("Oliver", 850),
+                new Order("Simon", 0), new Order("Lucy", 2300),
+                new Order("Mark", 640), new Order("Peter", 1990));
         long start = System.nanoTime();
         int made = 0;
         int problems = 0;

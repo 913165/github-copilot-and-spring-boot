@@ -13,10 +13,10 @@ public class ExamCheck {
 
     public static void main(String[] args) throws Exception {
         try (var pool = Executors.newFixedThreadPool(2)) {
-            var manish = pool.submit(check(78));
+            var martin = pool.submit(check(78));
             var olivia = pool.submit(check(91));
             System.out.println("Waiting");
-            System.out.println("Manish " + manish.get());
+            System.out.println("Martin " + martin.get());
             System.out.println("Olivia " + olivia.get());
         }
     }
