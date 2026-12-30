@@ -1,12 +1,12 @@
 public class TokenDemo {
     public static void main(String[] args) {
-        Token asha = new Token("Asha");
+        Token alice = new Token("Alice");
         Token peter = new Token("Peter");
-        Token nisha = new Token("Nisha");
+        Token nina = new Token("Nina");
 
-        asha.show();
+        alice.show();
         peter.show();
-        nisha.show();
+        nina.show();
 
         System.out.println("Total tokens: " + Token.getCount());
     }

@@ -1,7 +1,7 @@
 public class StageShow {
     public static void main(String[] args) {
         Performer[] performers = {
-            new Singer("Kavya"),
+            new Singer("Sophia"),
             new Magician("Oliver"),
             new Dancer("Nina")
         };

@@ -12,10 +12,10 @@ public class LibraryApp {
         Book book = new Book("Java Made Easy");
         Magazine magazine = new Magazine("Tech Today");
 
-        Member aditi = new Member("Aditi");
+        Member emma = new Member("Emma");
         Member daniel = new Member("Daniel");
 
-        desk.lend(book, aditi);
+        desk.lend(book, emma);
         desk.lend(book, daniel);
         desk.lend(magazine, daniel);
 

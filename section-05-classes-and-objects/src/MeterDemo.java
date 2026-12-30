@@ -5,7 +5,7 @@ public class MeterDemo {
         meter.recharge(800);
         meter.use(30);
         meter.recharge(-500);
-        meter.setOwner("Ishaan");
+        meter.setOwner("Ethan");
 
         System.out.println("Owner: " + meter.getOwner());
         System.out.println("Units: " + meter.getUnits());

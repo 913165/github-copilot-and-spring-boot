@@ -1,6 +1,6 @@
 public class ChargingStation {
     public static void main(String[] args) {
-        ElectricScooter scooter = new ElectricScooter("Meera");
+        ElectricScooter scooter = new ElectricScooter("Sarah");
         Phone phone = new Phone("David");
 
         scooter.park();

@@ -1,11 +1,11 @@
 public class CardShop {
     public static void main(String[] args) {
-        TravelCard riyaCard = new TravelCard("Riya", 500);
+        TravelCard lilyCard = new TravelCard("Lily", 500);
         TravelCard tomCard = new TravelCard("Tom", 100);
-        TravelCard nehaCard = new TravelCard("  Neha  ");
+        TravelCard noraCard = new TravelCard("  Nora  ");
 
-        riyaCard.show();
+        lilyCard.show();
         tomCard.show();
-        nehaCard.show();
+        noraCard.show();
     }
 }

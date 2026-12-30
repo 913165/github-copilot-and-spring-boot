@@ -2,7 +2,7 @@ import java.util.Arrays;
 
 public class GymMembers {
     public static void main(String[] args) {
-        String[] names = {"Kavya", "Daniel", "Arun"};
+        String[] names = {"Sophia", "Daniel", "Adam"};
         int[] monthsLeft = {12, 3, 6};
 
         Arrays.sort(names);

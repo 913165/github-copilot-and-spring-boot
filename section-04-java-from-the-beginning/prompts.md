@@ -103,7 +103,7 @@ Create PasswordCheck.java in the src folder. Write a method checkPassword that t
 ```
 
 ```text
-Explain the checkPassword method to me in simple Hindi, in three short lines. Keep the Java words in English. Do not change the code.
+Explain the checkPassword method to me in simple French, in three short lines. Keep the Java words in English. Do not change the code.
 ```
 
 ```text
