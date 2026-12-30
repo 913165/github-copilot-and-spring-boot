@@ -1,0 +1,23 @@
+package com.cityshop;
+
+import java.util.List;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+public class NewsController {
+
+    private final MailService mailService;
+
+    public NewsController(MailService mailService) {
+        this.mailService = mailService;
+    }
+
+    @PostMapping("/news")
+    public String news() throws InterruptedException {
+        mailService.sendAll(List.of(new Order(1, "Farah", "Lamp"),
+                new Order(2, "Lucas", "Chair"),
+                new Order(3, "Isha", "Kettle")));
+        return "news is on the way";
+    }
+}

@@ -1,0 +1,21 @@
+package com.cityshop;
+
+import java.util.List;
+import org.springframework.scheduling.annotation.Async;
+import org.springframework.stereotype.Service;
+
+@Service
+public class MailService {
+
+    public void sendAll(List<Order> orders) throws InterruptedException {
+        for (Order order : orders) {
+            send(order);
+        }
+    }
+
+    @Async
+    public void send(Order order) throws InterruptedException {
+        Thread.sleep(3_000);
+        Show.line("mail sent to " + order.customer());
+    }
+}

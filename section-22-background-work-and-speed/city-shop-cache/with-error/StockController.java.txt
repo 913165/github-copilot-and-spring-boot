@@ -1,0 +1,31 @@
+package com.cityshop;
+
+import org.springframework.cache.annotation.Cacheable;
+import org.springframework.stereotype.Service;
+import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.PathVariable;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+class StockController {
+
+    private final StockService stockService;
+
+    StockController(StockService stockService) {
+        this.stockService = stockService;
+    }
+
+    @GetMapping("/stock/{id}")
+    Integer stock(@PathVariable int id) {
+        return stockService.pieces(id);
+    }
+}
+
+@Service
+class StockService {
+
+    @Cacheable(cacheNames = "products", key = "#id")
+    public Integer pieces(int id) {
+        return 7;
+    }
+}
