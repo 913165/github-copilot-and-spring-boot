@@ -1,4 +1,4 @@
-# GitHub Copilot and Spring Boot
+# GitHub Copilot for Java and Spring Boot
 
 The code and the Copilot prompts of the course. Java from the beginning, then Spring Boot, and Copilot in every section.
 
