@@ -15,7 +15,8 @@ public class BookShelf {
         Collections.sort(books);
 
         for (Book book : books) {
-            System.out.println(book.title() + ": " + book.pages() + " pages");
+            System.out.println(book.title() + ": "
+                    + book.pages() + " pages");
         }
     }
 }

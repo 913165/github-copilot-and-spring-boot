@@ -15,7 +15,9 @@ public class FruitStock {
 
         System.out.println("Stock: " + stock);
         System.out.println("Apple stock: " + stock.get("Apple"));
-        System.out.println("Has Grapes: " + stock.containsKey("Grapes"));
-        System.out.println("Grapes stock: " + stock.getOrDefault("Grapes", 0));
+        System.out.println("Has Grapes: "
+                + stock.containsKey("Grapes"));
+        System.out.println("Grapes stock: "
+                + stock.getOrDefault("Grapes", 0));
     }
 }

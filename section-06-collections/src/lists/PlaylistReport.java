@@ -30,7 +30,8 @@ public class PlaylistReport {
 
         int seconds = total(songs);
         System.out.println("Songs: " + songs.size());
-        System.out.println("Total: " + seconds / 60 + " min " + seconds % 60 + " sec");
+        System.out.println("Total: " + seconds / 60 + " min "
+                + seconds % 60 + " sec");
         System.out.println("Longest: " + longest(songs).title());
     }
 }

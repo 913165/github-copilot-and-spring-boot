@@ -5,8 +5,10 @@ import java.util.TreeSet;
 
 public class Clubs {
     public static void main(String[] args) {
-        Set<String> chess = new TreeSet<>(Set.of("Meera", "Oliver", "Kabir"));
-        Set<String> music = new TreeSet<>(Set.of("Oliver", "Kabir", "Grace"));
+        Set<String> chess = new TreeSet<>(
+                Set.of("Sarah", "Oliver", "Lucas"));
+        Set<String> music = new TreeSet<>(
+                Set.of("Oliver", "Lucas", "Grace"));
 
         Set<String> both = new TreeSet<>(chess);
         both.retainAll(music);

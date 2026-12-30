@@ -10,7 +10,7 @@ public class ExpiredFood {
         List<Food> foods = new ArrayList<>(List.of(
                 new Food("Milk", -1),
                 new Food("Bread", 3),
-                new Food("Curd", -2),
+                new Food("Yogurt", -2),
                 new Food("Cheese", 10)
         ));
 

@@ -11,13 +11,14 @@ public class Hospital {
                 Comparator.comparingInt(Patient::level)
         );
 
-        patients.offer(new Patient("Anil", 3));
+        patients.offer(new Patient("Adam", 3));
         patients.offer(new Patient("Grace", 1));
-        patients.offer(new Patient("Leela", 2));
+        patients.offer(new Patient("Nina", 2));
 
         while (!patients.isEmpty()) {
             Patient patient = patients.poll();
-            System.out.println(patient.name() + ": level " + patient.level());
+            System.out.println(patient.name()
+                    + ": level " + patient.level());
         }
     }
 }

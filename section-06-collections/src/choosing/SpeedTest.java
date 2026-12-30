@@ -19,7 +19,8 @@ public class SpeedTest {
                 throw new IllegalStateException();
             }
         }
-        long arrayMillis = (System.nanoTime() - arrayStart) / 1_000_000;
+        long arrayMillis =
+                (System.nanoTime() - arrayStart) / 1_000_000;
 
         long setStart = System.nanoTime();
         for (int i = 0; i < 20000; i++) {
@@ -27,7 +28,8 @@ public class SpeedTest {
                 throw new IllegalStateException();
             }
         }
-        long setMillis = (System.nanoTime() - setStart) / 1_000_000;
+        long setMillis =
+                (System.nanoTime() - setStart) / 1_000_000;
 
         System.out.println("ArrayList: " + arrayMillis + " ms");
         System.out.println("HashSet: " + setMillis + " ms");

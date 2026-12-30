@@ -21,7 +21,9 @@ public class Playlist {
         System.out.println(songs);
 
         System.out.println("First song: " + songs.get(0));
-        System.out.println("Festival Night place: " + songs.indexOf("Festival Night"));
-        System.out.println("Contains Sunrise: " + songs.contains("Sunrise"));
+        System.out.println("Festival Night place: "
+                + songs.indexOf("Festival Night"));
+        System.out.println("Contains Sunrise: "
+                + songs.contains("Sunrise"));
     }
 }

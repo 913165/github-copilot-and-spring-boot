@@ -41,7 +41,8 @@ public class ContactBook {
     public TreeMap<String, List<String>> groupByCity() {
         TreeMap<String, List<String>> groups = new TreeMap<>();
         for (Contact contact : contacts.values()) {
-            groups.computeIfAbsent(contact.city(), city -> new ArrayList<>())
+            groups.computeIfAbsent(contact.city(),
+                            city -> new ArrayList<>())
                     .add(contact.name());
         }
         return groups;

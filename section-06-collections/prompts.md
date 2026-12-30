@@ -5,11 +5,11 @@ These are the prompts from the videos. Paste them into Copilot in IntelliJ. Your
 ## 1. Introduction
 
 ```text
-Create ArrayParty in the package party with a main method. A String array with the size 3 for the guests Neha, James and Arjun, one line for each guest. Then put a fourth guest, Emma, into place 3. Do not make the array bigger, I want to see the problem. Print the number of guests with a short label. No comments.
+Create ArrayParty in the package party with a main method. A String array with the size 3 for the guests Nora, James and Jack, one line for each guest. Then put a fourth guest, Emma, into place 3. Do not make the array bigger, I want to see the problem. Print the number of guests with a short label. No comments.
 ```
 
 ```text
-Now create PartyPlan in the same package with collections. A List of the guests Neha, James, Arjun and Emma. A Set of their cities, where Mumbai is added two times and London one time. A Map with the table number of Neha, 4, and James, 7. Print the number of guests, the second guest, the number of cities and the table of James, each with a short label. No comments.
+Now create PartyPlan in the same package with collections. A List of the guests Nora, James, Jack and Emma. A Set of their cities, where Mumbai is added two times and London one time. A Map with the table number of Nora, 4, and James, 7. Print the number of guests, the second guest, the number of cities and the table of James, each with a short label. No comments.
 ```
 
 ```text
@@ -45,7 +45,7 @@ Create ThreeOrders in the package sets with a main method. A List of the cities 
 ```
 
 ```text
-Create Clubs in the package sets with a main method. A set chess with Meera, Oliver and Kabir. A set music with Oliver, Kabir and Grace. Print who is in both clubs, who is only in chess, and all members. Use retainAll, removeAll and addAll on copies, and TreeSet.
+Create Clubs in the package sets with a main method. A set chess with Sarah, Oliver and Lucas. A set music with Oliver, Lucas and Grace. Print who is in both clubs, who is only in chess, and all members. Use retainAll, removeAll and addAll on copies, and TreeSet.
 ```
 
 ```text
@@ -67,7 +67,7 @@ Create IceCreamVotes in the package maps with a main method. The votes Chocolate
 ```
 
 ```text
-Create CityGroups in the package maps with a main method. A TreeMap from the city to a List of names. Add Aarav to Mumbai, Lucy to London, Sneha to Mumbai and Harry to London with a small method add that uses computeIfAbsent. Print each city with its names.
+Create CityGroups in the package maps with a main method. A TreeMap from the city to a List of names. Add Adam to Mumbai, Lucy to London, Sophia to Mumbai and Harry to London with a small method add that uses computeIfAbsent. Print each city with its names.
 ```
 
 ```text
@@ -85,7 +85,7 @@ Create ShoppingLoop in the package looping with a main method. A list of Milk, B
 ```
 
 ```text
-Create ExpiredFood in the package looping with a record Food with name and daysLeft inside the class. A list with Milk -1, Bread 3, Curd -2 and Cheese 10. In a for each loop, remove the food from the list if daysLeft is less than 0. Then print the list. Do not repair it, I want to see the problem.
+Create ExpiredFood in the package looping with a record Food with name and daysLeft inside the class. A list with Milk -1, Bread 3, Yogurt -2 and Cheese 10. In a for each loop, remove the food from the list if daysLeft is less than 0. Then print the list. Do not repair it, I want to see the problem.
 ```
 
 ```text
@@ -103,11 +103,11 @@ I will explain TaskCleaner in my own words. 1. The iterator goes to each task, o
 ## 6. Sorting and Comparing
 
 ```text
-Create PriceSort in the package sorting with a main method. A list of prices 450, 99, 1200 and 300, and a list of names Ravi, Alice, Zoya and Ben. Sort the prices up and print them, sort them down with Comparator.reverseOrder and print them, sort the names and print them.
+Create PriceSort in the package sorting with a main method. A list of prices 450, 99, 1200 and 300, and a list of names Ryan, Alice, Zoe and Ben. Sort the prices up and print them, sort them down with Comparator.reverseOrder and print them, sort the names and print them.
 ```
 
 ```text
-Create a record Player in the package sorting with name, runs and age. Then create PlayerRanking in the same package. A list with Rohan 540 runs age 31, Tom 610 runs age 28, Arjun 540 runs age 24 and Sam 480 runs age 35. Sort by runs from high to low, and for the same runs by the younger age first. Use Comparator.comparing methods with method references. Print a numbered ranking with name, runs and age.
+Create a record Player in the package sorting with name, runs and age. Then create PlayerRanking in the same package. A list with Henry 540 runs age 31, Tom 610 runs age 28, Jack 540 runs age 24 and Sam 480 runs age 35. Sort by runs from high to low, and for the same runs by the younger age first. Use Comparator.comparing methods with method references. Print a numbered ranking with name, runs and age.
 ```
 
 ```text
@@ -125,7 +125,7 @@ In PlayerRanking, for the same runs, I want the older player first. Make the sma
 ## 7. Queues and Stacks
 
 ```text
-Create CoffeeQueue in the package queues with a main method. A Queue with ArrayDeque. Priya, John and Isha stand in the line. Print who is next with peek. Then serve everybody with a while loop and poll, and print the name and how many people still wait. At the end call poll one more time and print the result.
+Create CoffeeQueue in the package queues with a main method. A Queue with ArrayDeque. Sarah, John and Lily stand in the line. Print who is next with peek. Then serve everybody with a while loop and poll, and print the name and how many people still wait. At the end call poll one more time and print the result.
 ```
 
 ```text
@@ -133,7 +133,7 @@ Create UndoText in the package queues with a main method. A Deque as a stack wit
 ```
 
 ```text
-Create Hospital in the package queues with a record Patient with name and level inside the class. A PriorityQueue where the smallest level comes first. Add Anil 3, Grace 1, Leela 2. Then call the patients one by one and print the name and the level.
+Create Hospital in the package queues with a record Patient with name and level inside the class. A PriorityQueue where the smallest level comes first. Add Adam 3, Grace 1, Nina 2. Then call the patients one by one and print the name and the level.
 ```
 
 ```text
@@ -155,7 +155,7 @@ Create a class Box<T> in the package generics with a private item, put and get. 
 ```
 
 ```text
-Create a record Pair<A, B> in the package generics with first and second. Then create PairDemo in the same package. One pair with Kavya and 91, one pair with Edward and true. Print the first and the second of both pairs.
+Create a record Pair<A, B> in the package generics with first and second. Then create PairDemo in the same package. One pair with Sophia and 91, one pair with Edward and true. Print the first and the second of both pairs.
 ```
 
 ```text
@@ -177,7 +177,7 @@ Create SpeedTest in the package choosing with a main method. Fill an ArrayList a
 ```
 
 ```text
-Create ClosedList in the package choosing with a class Team inside. Team has a private list of members, an add method, and a method getMembers that returns List.copyOf of the members. In main, add Farhan and Chloe, get the members, print them, and then try to add Hacker to the list that you got.
+Create ClosedList in the package choosing with a class Team inside. Team has a private list of members, an add method, and a method getMembers that returns List.copyOf of the members. In main, add Frank and Chloe, get the members, print them, and then try to add Hacker to the list that you got.
 ```
 
 ```text
@@ -195,5 +195,5 @@ Next. Now do step 2. The method add returns false if the name is already there. 
 ```
 
 ```text
-Next. Now do step 3. In ContactBook, find also puts the name on top of a Deque of the last seen names, no name twice, and not more than 3. Add getLastSeen, which returns a copy as a List. Add groupByCity, which returns a TreeMap from the city to a List of names. Then create ContactApp in the same package with a main method. Add Diya 98200 Mumbai, Jack 77100 London, Vikram 98330 Mumbai and Olivia 77450 London. Try to add Diya again and print the result. Find Jack, Diya, Vikram, Jack and Olivia. Print the phone of Jack, the last seen names, and the groups. Show the full ContactBook.
+Next. Now do step 3. In ContactBook, find also puts the name on top of a Deque of the last seen names, no name twice, and not more than 3. Add getLastSeen, which returns a copy as a List. Add groupByCity, which returns a TreeMap from the city to a List of names. Then create ContactApp in the same package with a main method. Add Diana 98200 Mumbai, Jack 77100 London, Victor 98330 Mumbai and Olivia 77450 London. Try to add Diana again and print the result. Find Jack, Diana, Victor, Jack and Olivia. Print the phone of Jack, the last seen names, and the groups. Show the full ContactBook.
 ```

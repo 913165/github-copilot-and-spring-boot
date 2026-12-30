@@ -6,8 +6,10 @@ import java.util.List;
 
 public class PriceSort {
     public static void main(String[] args) {
-        List<Integer> prices = new ArrayList<>(List.of(450, 99, 1200, 300));
-        List<String> names = new ArrayList<>(List.of("Ravi", "Alice", "Zoya", "Ben"));
+        List<Integer> prices = new ArrayList<>(
+                List.of(450, 99, 1200, 300));
+        List<String> names = new ArrayList<>(
+                List.of("Ryan", "Alice", "Zoe", "Ben"));
 
         prices.sort(Comparator.naturalOrder());
         System.out.println(prices);

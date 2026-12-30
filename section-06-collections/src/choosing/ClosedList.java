@@ -18,7 +18,7 @@ public class ClosedList {
 
     public static void main(String[] args) {
         Team team = new Team();
-        team.add("Farhan");
+        team.add("Frank");
         team.add("Chloe");
 
         List<String> members = team.getMembers();

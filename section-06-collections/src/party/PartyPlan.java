@@ -10,9 +10,9 @@ import java.util.Set;
 public class PartyPlan {
     public static void main(String[] args) {
         List<String> guests = new ArrayList<>();
-        guests.add("Neha");
+        guests.add("Nora");
         guests.add("James");
-        guests.add("Arjun");
+        guests.add("Jack");
         guests.add("Emma");
 
         Set<String> cities = new HashSet<>();
@@ -21,7 +21,7 @@ public class PartyPlan {
         cities.add("London");
 
         Map<String, Integer> tables = new HashMap<>();
-        tables.put("Neha", 4);
+        tables.put("Nora", 4);
         tables.put("James", 7);
 
         System.out.println("Guests: " + guests.size());
