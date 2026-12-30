@@ -1,6 +1,6 @@
 public class MovieTicket {
     public static void main(String[] args) {
-        String customer = "Meera";
+        String customer = "Sarah";
         int seats = 2;
         double price = 180.50;
         boolean paid = true;

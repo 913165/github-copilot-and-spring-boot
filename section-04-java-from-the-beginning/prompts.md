@@ -5,13 +5,13 @@ These are the prompts from the videos. Paste them into Copilot in IntelliJ. Your
 ## 2. Variables and Data Types
 
 ```text
-Create MovieTicket.java in the src folder. Make four variables: customer is Meera, seats is 2, price is 180.50, and paid is true. Print each one with a label. Then change seats to 3 and print seats again. Keep it simple for a beginner, with only the main method. Then compile it, run it, and show me the output.
+Create MovieTicket.java in the src folder. Make four variables: customer is Sarah, seats is 2, price is 180.50, and paid is true. Print each one with a label. Then change seats to 3 and print seats again. Keep it simple for a beginner, with only the main method. Then compile it, run it, and show me the output.
 ```
 
 ## 3. Operators and Calculations
 
 ```text
-Create ShopBill.java in the src folder. 3 notebooks cost 40 rupees each, and a pen costs 25 rupees. Print the notebook cost, the total, and the total after a 20 rupee discount. Then Arjun and Emma share the bill: print the share and the remainder using int, and then the exact share using double. Keep it simple for a beginner, with only the main method. Then compile it, run it, and show me the output.
+Create ShopBill.java in the src folder. 3 notebooks cost 40 rupees each, and a pen costs 25 rupees. Print the notebook cost, the total, and the total after a 20 rupee discount. Then Jack and Emma share the bill: print the share and the remainder using int, and then the exact share using double. Keep it simple for a beginner, with only the main method. Then compile it, run it, and show me the output.
 ```
 
 ## 4. Taking Input from the User
@@ -113,7 +113,7 @@ Now the same in simple Spanish.
 ## 12. Case Study: Shop Billing
 
 ```text
-Create StationeryShop.java, a billing program for a small stationery shop in India. We will build it in small steps. This is step 1 only. Keep the items in two arrays: Notebook 60, Pen 15, Geometry Box 120 and Crayons 80 rupees. Write a method showMenu that prints every item with its number, starting from 1, and its price. In the main method, ask for the customer name, print a welcome line, and call showMenu. Keep it simple for a beginner, no comments.
+Create StationeryShop.java, a billing program for a small stationery shop. We will build it in small steps. This is step 1 only. Keep the items in two arrays: Notebook 60, Pen 15, Geometry Box 120 and Crayons 80 rupees. Write a method showMenu that prints every item with its number, starting from 1, and its price. In the main method, ask for the customer name, print a welcome line, and call showMenu. Keep it simple for a beginner, no comments.
 ```
 
 ```text

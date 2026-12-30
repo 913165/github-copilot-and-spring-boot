@@ -17,6 +17,7 @@ public class DeliveryCharge {
         }
 
         System.out.println("Delivery charge: Rs. " + deliveryCharge);
-        System.out.println("Total to pay: Rs. " + (orderAmount + deliveryCharge));
+        System.out.println("Total to pay: Rs. "
+                + (orderAmount + deliveryCharge));
     }
 }

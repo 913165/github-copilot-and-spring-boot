@@ -1,5 +1,6 @@
 public class BillMaker {
-    public static double printItem(String name, int quantity, double price) {
+    public static double printItem(String name, int quantity,
+            double price) {
         double total = price * quantity;
         System.out.println(name + ": " + quantity + " x " + price + " = " + total + " rupees");
         return total;
