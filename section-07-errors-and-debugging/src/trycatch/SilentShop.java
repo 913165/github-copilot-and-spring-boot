@@ -7,7 +7,8 @@ public class SilentShop {
         try {
             price = Integer.parseInt("12O");
         } catch (NumberFormatException exception) {
-            System.out.println("Wrong price: " + exception.getMessage());
+            System.out.println("Wrong price: "
+                    + exception.getMessage());
         }
 
         System.out.println(price * 3);

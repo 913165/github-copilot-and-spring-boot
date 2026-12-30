@@ -19,11 +19,11 @@ Create an interface Discount in the package lambdas with one method apply that t
 ```
 
 ```text
-Create FourHelpers in the package lambdas with a main method. One Predicate that checks if a text is longer than 5 letters, one Function that gives the length of a text, one Consumer that prints Hello and the text, and one Supplier that gives the text Guest. Use each one one time with the name Shreya, and print the results.
+Create FourHelpers in the package lambdas with a main method. One Predicate that checks if a text is longer than 5 letters, one Function that gives the length of a text, one Consumer that prints Hello and the text, and one Supplier that gives the text Guest. Use each one one time with the name Sophia, and print the results.
 ```
 
 ```text
-Create LambdaTrap in the package lambdas with a main method. A normal int counter = 0. A list of the names Dev and Lily. In names.forEach with a lambda, increase the counter. Print the counter. Do not repair it, I want to see the build error.
+Create LambdaTrap in the package lambdas with a main method. A normal int counter = 0. A list of the names Dan and Lily. In names.forEach with a lambda, increase the counter. Print the counter. Do not repair it, I want to see the build error.
 ```
 
 ```text
@@ -41,7 +41,7 @@ Create StreamSteps in the package streams with a main method. A stream of the nu
 ```
 
 ```text
-Create StreamTwice in the package streams with a main method. A stream of the names Ishaan and Molly in a variable. Print the count, and then try to print every name with the same variable. Do not repair it, I want to see the problem.
+Create StreamTwice in the package streams with a main method. A stream of the names Ethan and Molly in a variable. Print the count, and then try to print every name with the same variable. Do not repair it, I want to see the problem.
 ```
 
 ```text
@@ -63,13 +63,13 @@ Create EmptySales in the package totals with a main method. An empty list of Int
 ```
 
 ```text
-Create NameLine in the package totals with a main method. A list of the names Tara, Jacob and Nikhil. I want exactly this output, in one line: Team: Tara | Jacob | Nikhil (3 people). Use Collectors.joining.
+Create NameLine in the package totals with a main method. A list of the names Tara, Jacob and Nathan. I want exactly this output, in one line: Team: Tara | Jacob | Nathan (3 people). Use Collectors.joining.
 ```
 
 ## 5. Optional: No More Null Errors
 
 ```text
-Create a record Guest in the package optionals with name and room as int. Then create HotelDesk with a method findGuest that takes a List of Guest and a name, and returns an Optional of Guest with a stream. In main, the guests are Aditya 12 and Sophie 27. Look for Sophie and for Martin. Print the room of Sophie with map and orElse, and for Martin print no room with the same way. At the end use ifPresentOrElse for Martin to print Not found.
+Create a record Guest in the package optionals with name and room as int. Then create HotelDesk with a method findGuest that takes a List of Guest and a name, and returns an Optional of Guest with a stream. In main, the guests are Adam 12 and Sophie 27. Look for Sophie and for Martin. Print the room of Sophie with map and orElse, and for Martin print no room with the same way. At the end use ifPresentOrElse for Martin to print Not found.
 ```
 
 ```text
@@ -77,7 +77,7 @@ Create OptionalTrap in the package optionals with a main method. An empty Option
 ```
 
 ```text
-Create OptionalChain in the package optionals with a main method. A static method show takes an Optional of String and returns: the text without spaces at the ends, only if it is not empty after that, in capital letters, or the word NOBODY. Call it with Optional.of(" riya "), with Optional.of(" ") and with Optional.ofNullable(null), and print the three results.
+Create OptionalChain in the package optionals with a main method. A static method show takes an Optional of String and returns: the text without spaces at the ends, only if it is not empty after that, in capital letters, or the word NOBODY. Call it with Optional.of(" lily "), with Optional.of(" ") and with Optional.ofNullable(null), and print the three results.
 ```
 
 ```text
@@ -109,7 +109,7 @@ Create OldCheck in the package patterns with a method info that takes an Object,
 ```
 
 ```text
-Create in the package patterns: a sealed interface Payment that permits three records: Card with the last four digits as String, Cash with an amount given as int, and Upi with an id as String. Then create PaymentDesk with a method describe that takes a Payment and uses a switch with record patterns to return a text. For Cash, use when for an amount given above 2000 with the text Please check the note. In main, print describe for Card 4417, Cash 500, Cash 5000 and Upi neha@bank.
+Create in the package patterns: a sealed interface Payment that permits three records: Card with the last four digits as String, Cash with an amount given as int, and Upi with an id as String. Then create PaymentDesk with a method describe that takes a Payment and uses a switch with record patterns to return a text. For Cash, use when for an amount given above 2000 with the text Please check the note. In main, print describe for Card 4417, Cash 500, Cash 5000 and Upi nora@bank.
 ```
 
 ```text

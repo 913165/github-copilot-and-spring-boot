@@ -12,7 +12,7 @@ public class OptionalChain {
     }
 
     public static void main(String[] args) {
-        System.out.println(show(Optional.of(" riya ")));
+        System.out.println(show(Optional.of(" lily ")));
         System.out.println(show(Optional.of(" ")));
         System.out.println(show(Optional.ofNullable(null)));
     }

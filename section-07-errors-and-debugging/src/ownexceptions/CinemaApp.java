@@ -5,11 +5,12 @@ public class CinemaApp {
         Cinema cinema = new Cinema();
 
         try {
-            cinema.book("Aisha", 4);
+            cinema.book("Alice", 4);
             cinema.book("Thomas", 5);
         } catch (NotEnoughSeatsException exception) {
             System.out.println(exception.getMessage());
-            System.out.println("Tip: " + exception.getFree() + " seats are free");
+            System.out.println("Tip: "
+                    + exception.getFree() + " seats are free");
         }
     }
 }

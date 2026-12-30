@@ -14,6 +14,6 @@ public class PaymentDesk {
         System.out.println(describe(new Card("4417")));
         System.out.println(describe(new Cash(500)));
         System.out.println(describe(new Cash(5000)));
-        System.out.println(describe(new Upi("neha@bank")));
+        System.out.println(describe(new Upi("nora@bank")));
     }
 }

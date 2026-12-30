@@ -59,7 +59,7 @@ Compare DiaryOld and Diary. What is better in the new one? Three very short poin
 ## 4. Making Your Own Exceptions
 
 ```text
-Create my own exception NotEnoughSeatsException in the package ownexceptions. It extends RuntimeException, has the fields wanted and free with getters, and the message Only 2 seats free, you want 5 with the real numbers. Then create Cinema in the same package with a private int freeSeats of 6 and a method book that takes a name and seats. It throws the exception if there are not enough seats. If not, it books and prints the name with the seats. In CinemaApp, Aisha books 4 seats, then Thomas books 5 seats. Catch the exception, print the message, and print a tip with the number of free seats.
+Create my own exception NotEnoughSeatsException in the package ownexceptions. It extends RuntimeException, has the fields wanted and free with getters, and the message Only 2 seats free, you want 5 with the real numbers. Then create Cinema in the same package with a private int freeSeats of 6 and a method book that takes a name and seats. It throws the exception if there are not enough seats. If not, it books and prints the name with the seats. In CinemaApp, Alice books 4 seats, then Thomas books 5 seats. Catch the exception, print the message, and print a tip with the number of free seats.
 ```
 
 ```text
@@ -109,5 +109,5 @@ Create in the package transfer: TransferException extends RuntimeException with 
 ```
 
 ```text
-Create TransferApp in the package transfer with a main method. Ananya has 5000 rupees and William has 1000. A small method trySend calls the service in a try block, catches TransferException and prints Failed with the message. Try 2000 from Ananya to William, 9000 from Ananya to William, minus 50 from William to Ananya, and 100 from Ananya to Ananya. At the end print both balances and the total of both. Full code, no comments.
+Create TransferApp in the package transfer with a main method. Olivia has 5000 rupees and William has 1000. A small method trySend calls the service in a try block, catches TransferException and prints Failed with the message. Try 2000 from Olivia to William, 9000 from Olivia to William, minus 50 from William to Olivia, and 100 from Olivia to Olivia. At the end print both balances and the total of both. Full code, no comments.
 ```

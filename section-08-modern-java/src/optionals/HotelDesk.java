@@ -12,7 +12,7 @@ public class HotelDesk {
 
     public static void main(String[] args) {
         List<Guest> guests = List.of(
-                new Guest("Aditya", 12),
+                new Guest("Adam", 12),
                 new Guest("Sophie", 27)
         );
 

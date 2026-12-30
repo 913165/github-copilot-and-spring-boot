@@ -12,7 +12,7 @@ public class FourHelpers {
         Consumer<String> greet = text -> System.out.println("Hello " + text);
         Supplier<String> guest = () -> "Guest";
 
-        String name = "Shreya";
+        String name = "Sophia";
         System.out.println(longerThanFive.test(name));
         System.out.println(length.apply(name));
         greet.accept(name);

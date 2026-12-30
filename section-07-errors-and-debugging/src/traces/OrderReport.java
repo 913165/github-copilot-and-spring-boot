@@ -9,11 +9,11 @@ public class OrderReport {
 
     public static void printReport() {
         List<Integer> orders = List.of();
-
         try {
             System.out.println(averagePrice(900, orders));
         } catch (ArithmeticException exception) {
-            throw new IllegalStateException("Report failed for Monday", exception);
+            throw new IllegalStateException(
+                    "Report failed for Monday", exception);
         }
     }
 
