@@ -1,0 +1,42 @@
+package com.cityshop;
+
+import java.security.Principal;
+import java.util.List;
+import org.springframework.jdbc.core.simple.JdbcClient;
+import org.springframework.web.bind.annotation.*;
+
+@RestController
+@RequestMapping("/orders")
+public class OrderController {
+    private final JdbcClient db;
+
+    public OrderController(JdbcClient db) {
+        this.db = db;
+    }
+
+    @GetMapping("/{id}")
+    public Order one(@PathVariable long id) {
+        return db.sql("SELECT * FROM customer_order WHERE id = ?")
+                .param(id).query(Order.class).single();
+    }
+
+    @GetMapping("/search")
+    public List<Order> search(@RequestParam String word, Principal user) {
+        return db.sql("SELECT * FROM customer_order WHERE customer = '"
+                + user.getName() + "' AND product LIKE '%" + word + "%'")
+                .query(Order.class).list();
+    }
+
+    @PutMapping("/{id}")
+    public void change(@PathVariable long id, @RequestBody Order order) {
+        db.sql("""
+                UPDATE customer_order SET product = ?, price = ?, address = ?
+                WHERE id = ?""")
+                .params(order.product(), order.price(), order.address(), id)
+                .update();
+    }
+
+    public record Order(long id, String customer, String product,
+            int price, String address) {
+    }
+}
