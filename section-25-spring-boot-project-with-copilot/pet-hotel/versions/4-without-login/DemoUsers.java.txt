@@ -1,0 +1,33 @@
+package com.pethotel;
+
+import java.util.List;
+
+import org.springframework.boot.CommandLineRunner;
+import org.springframework.stereotype.Component;
+
+@Component
+public class DemoUsers implements CommandLineRunner {
+    private final AppUserRepository users;
+
+    public DemoUsers(AppUserRepository users) {
+        this.users = users;
+    }
+
+    @Override
+    public void run(String... args) {
+        if (users.count() != 0) {
+            return;
+        }
+        users.saveAll(List.of(
+            new AppUser(
+                "Emma", "emma@example.com", "555-0101", "none", Role.CUSTOMER
+            ),
+            new AppUser(
+                "Jack", "jack@example.com", "555-0102", "none", Role.CUSTOMER
+            ),
+            new AppUser(
+                "Grace", "grace@example.com", "555-0103", "none", Role.STAFF
+            )
+        ));
+    }
+}

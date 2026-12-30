@@ -1,0 +1,20 @@
+package com.pethotel;
+
+import java.time.LocalDate;
+import java.util.Objects;
+
+public record NewBooking(
+    Long roomId,
+    Species species,
+    String petName,
+    LocalDate checkIn,
+    LocalDate checkOut
+) {
+    public NewBooking {
+        Objects.requireNonNull(roomId);
+        Objects.requireNonNull(species);
+        Objects.requireNonNull(petName);
+        Objects.requireNonNull(checkIn);
+        Objects.requireNonNull(checkOut);
+    }
+}

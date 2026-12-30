@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pet Hotel</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="box header">
+    <strong>Pet Hotel</strong>
+    <div>
+      <span id="greeting"></span>
+      <button id="logout" type="button">Log out</button>
+    </div>
+  </header>
+
+  <p id="error" class="error" role="alert"></p>
+
+  <form id="search" class="box row">
+    <label>
+      Animal
+      <select name="species">
+        <option value="DOG">Dog</option>
+        <option value="CAT">Cat</option>
+      </select>
+    </label>
+    <label>from <input type="date" name="checkIn" required></label>
+    <label>to <input type="date" name="checkOut" required></label>
+    <button type="submit">Show free rooms</button>
+  </form>
+
+  <div id="rooms"></div>
+
+  <section class="box">
+    <strong>My bookings:</strong>
+    <div id="bookings"></div>
+  </section>
+</body>
+</html>
