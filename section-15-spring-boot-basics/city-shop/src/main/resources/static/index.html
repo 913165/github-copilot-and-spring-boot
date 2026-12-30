@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>City Shop</title>
+  <style>
+    body { font-family: sans-serif; margin: 2rem; }
+    a { color: teal; }
+  </style>
+</head>
+<body>
+  <h1>City Shop</h1>
+  <p>Welcome to our shop.</p>
+  <a href="/hello">Say hello</a>
+  <p id="status">Loading shop hours...</p>
+  <script>
+    const status = document.getElementById("status");
+    fetch("/status")
+      .then(response => {
+        if (!response.ok) throw new Error("Status request failed");
+        return response.json();
+      })
+      .then(shop => {
+        status.textContent = shop.message;
+        status.style.color = shop.open ? "green" : "red";
+      })
+      .catch(() => { status.textContent = "Shop hours unavailable."; });
+  </script>
+</body>
+</html>
