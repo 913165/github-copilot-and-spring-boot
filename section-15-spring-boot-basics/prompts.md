@@ -41,7 +41,7 @@ Create HelloController: the address /hello returns the text Welcome to City Shop
 ```
 
 ```text
-Add a second address to HelloController: /team returns the text Priya and George work today.
+Add a second address to HelloController: /team returns the text Paula and George work today.
 ```
 
 ```text

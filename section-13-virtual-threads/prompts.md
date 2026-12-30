@@ -49,7 +49,7 @@ I start 10000 virtual threads, and each one calls my database. What breaks first
 ## 5. Common Mistakes
 
 ```text
-Create WhoAmI in the package guests: with a ScopedValue of String called USER: where USER is Anita run a method greet that prints Hello and the user. After that print isBound.
+Create WhoAmI in the package guests: with a ScopedValue of String called USER: where USER is Anna run a method greet that prints Hello and the user. After that print isBound.
 ```
 
 ```text
