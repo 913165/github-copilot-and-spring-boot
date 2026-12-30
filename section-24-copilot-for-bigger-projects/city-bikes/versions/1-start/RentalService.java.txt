@@ -1,0 +1,32 @@
+package com.citybikes;
+
+import java.time.Clock;
+import java.time.LocalDateTime;
+import org.springframework.stereotype.Service;
+import org.springframework.transaction.annotation.Transactional;
+
+@Service
+public class RentalService {
+
+    private final BikeRepository bikes;
+    private final RentalRepository rentals;
+    private final Clock clock;
+
+    public RentalService(BikeRepository bikes, RentalRepository rentals,
+            Clock clock) {
+        this.bikes = bikes;
+        this.rentals = rentals;
+        this.clock = clock;
+    }
+
+    @Transactional
+    public RentalView start(NewRental order) {
+        Bike bike = bikes.findById(order.bikeId())
+                .orElseThrow(() -> new NotFoundException(
+                        "Bike", order.bikeId()));
+        bike.take();
+        Rental rental = new Rental(bike, order.customer(),
+                LocalDateTime.now(clock));
+        return RentalView.of(rentals.save(rental));
+    }
+}

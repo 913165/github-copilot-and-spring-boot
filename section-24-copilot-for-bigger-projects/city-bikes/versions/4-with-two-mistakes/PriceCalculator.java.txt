@@ -1,0 +1,12 @@
+package com.citybikes;
+
+public class PriceCalculator {
+
+    public int price(int pricePerHour, int minutes) {
+        int hours = minutes / 60 + 1;
+        if (hours > 6) {
+            return pricePerHour * 5;
+        }
+        return pricePerHour * hours;
+    }
+}

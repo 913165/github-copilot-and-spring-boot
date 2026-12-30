@@ -1,0 +1,72 @@
+package com.citybikes;
+
+import jakarta.validation.Valid;
+import org.springframework.http.HttpStatus;
+import org.springframework.web.bind.annotation.PostMapping;
+import org.springframework.web.bind.annotation.RequestBody;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.ResponseStatus;
+import org.springframework.web.bind.annotation.RestController;
+
+@RestController
+@RequestMapping("/rentals")
+public class RentalController {
+
+    private final RentalService rentalService;
+    private final RentalRepository rentalRepository;
+
+    public RentalController(RentalService rentalService,
+            RentalRepository rentalRepository) {
+        this.rentalService = rentalService;
+        this.rentalRepository = rentalRepository;
+    }
+
+    @PostMapping
+    @ResponseStatus(HttpStatus.CREATED)
+    public RentalView start(@Valid @RequestBody NewRental order) {
+        return rentalService.start(order);
+    }
+
+    @org.springframework.web.bind.annotation.PostMapping("/{id}/return")
+    @org.springframework.transaction.annotation.Transactional
+    public ReturnResult returnBike(@org.springframework.web.bind.annotation.PathVariable("id") Long id) {
+        Rental rental = rentalRepository.findByIdForUpdate(id)
+                .orElseThrow(() -> new org.springframework.web.server.ResponseStatusException(
+                        org.springframework.http.HttpStatus.NOT_FOUND, "Rental not found"));
+
+        if (rental.getEndedAt() != null) {
+            throw new org.springframework.web.server.ResponseStatusException(
+                    org.springframework.http.HttpStatus.CONFLICT, "Rental already ended");
+        }
+
+        java.time.LocalDateTime endedAt = java.time.LocalDateTime.now();
+        java.time.Duration elapsed = java.time.Duration.between(rental.getStartedAt(), endedAt);
+        int hourlyRate = rental.getBike().getPricePerHour();
+
+        if (elapsed.isNegative() || hourlyRate < 0) {
+            throw new org.springframework.web.server.ResponseStatusException(
+                    org.springframework.http.HttpStatus.CONFLICT, "Invalid rental time or hourly rate");
+        }
+
+        long hours = elapsed.getSeconds() / 3600;
+        if (elapsed.getSeconds() % 3600 != 0 || elapsed.getNano() != 0) {
+            hours++;
+        }
+
+        final int price;
+        try {
+            price = Math.toIntExact(Math.multiplyExact(hours, (long) hourlyRate));
+        } catch (ArithmeticException ex) {
+            throw new org.springframework.web.server.ResponseStatusException(
+                    org.springframework.http.HttpStatus.CONFLICT, "Rental price exceeds supported range", ex);
+        }
+
+        rental.setEndedAt(endedAt);
+        rental.setPrice(price);
+        rental.getBike().bringBack();
+
+        return new ReturnResult(price);
+    }
+
+    public record ReturnResult(int price) {}
+}

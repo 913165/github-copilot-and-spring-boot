@@ -1,0 +1,12 @@
+{
+  "servers": {
+    "city-workshop": {
+      "command": "java",
+      "args": [
+        "-cp", "C:/Projects/city-workshop/lib/*",
+        "C:/Projects/city-workshop/src/main/java/com/cityworkshop/WorkshopServer.java",
+        "C:/Projects/city-workshop/workshop.csv"
+      ]
+    }
+  }
+}
