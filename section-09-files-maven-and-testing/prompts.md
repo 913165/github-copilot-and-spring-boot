@@ -15,7 +15,7 @@ Look at this program: Files.writeString(Path.of("note.txt"), "Buy milk"); String
 ## 2. Reading and Writing Files
 
 ```text
-Create VisitorBook in the package files. A static method add takes a name and adds it as a new line at the end of the file visitors.txt, the file is created if it is not there. A static method show reads all lines and prints them with numbers. In main add Rohan and Emily, then show.
+Create VisitorBook in the package files. A static method add takes a name and adds it as a new line at the end of the file visitors.txt, the file is created if it is not there. A static method show reads all lines and prints them with numbers. In main add Ryan and Emily, then show.
 ```
 
 ```text
@@ -55,7 +55,7 @@ Create Product in the package shop as a record with name and price as int, and P
 ```
 
 ```text
-Give me only the dependency block for Gson 2.14.0 for my pom.xml.
+Add the dependency for Gson 2.14.0 to my pom.xml.
 ```
 
 ```text
@@ -65,7 +65,7 @@ Is com.google.code.gson:gson the right name for Gson in Maven? And why should I 
 ## 5. Your First Test with JUnit
 
 ```text
-Give me only the dependency block for JUnit Jupiter 6.1.3 with the scope test.
+Add the dependency for JUnit Jupiter 6.1.3 with the scope test to my pom.xml.
 ```
 
 ```text
