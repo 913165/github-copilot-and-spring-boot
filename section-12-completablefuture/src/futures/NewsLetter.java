@@ -7,7 +7,7 @@ public class NewsLetter {
     public static void main(String[] args) {
         try (var pool = Executors.newFixedThreadPool(2)) {
             var tasks = new CompletableFuture<?>[3];
-            String[] names = {"Vikram", "Hannah", "Leo"};
+            String[] names = {"Victor", "Hannah", "Leo"};
             for (int i = 0; i < names.length; i++) {
                 String name = names[i];
                 tasks[i] = CompletableFuture.runAsync(() -> {

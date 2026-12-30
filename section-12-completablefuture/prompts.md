@@ -19,7 +19,7 @@ Create LostPizza in the package futures: the same supplyAsync and thenAccept, bu
 ```
 
 ```text
-Create NewsLetter in the package futures: runAsync with an own fixed thread pool with 2 threads (try with resources) for 3 emails to Vikram, Hannah and Leo, 500 milliseconds each, printing Sent to, the name and by and the thread name. Wait for all with allOf.
+Create NewsLetter in the package futures: runAsync with an own fixed thread pool with 2 threads (try with resources) for 3 emails to Victor, Hannah and Leo, 500 milliseconds each, printing Sent to, the name and by and the thread name. Wait for all with allOf.
 ```
 
 ```text
