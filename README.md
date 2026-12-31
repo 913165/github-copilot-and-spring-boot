@@ -47,6 +47,6 @@ Try to write the prompt yourself first, and look here only when you are stuck.
 | [23. Going Live](section-23-going-live) | 36 | [16 prompts](section-23-going-live/prompts.md) |
 | [24. Copilot for Bigger Projects](section-24-copilot-for-bigger-projects) | 41 | [23 prompts](section-24-copilot-for-bigger-projects/prompts.md) |
 | [25. Spring Boot Project with Copilot](section-25-spring-boot-project-with-copilot) | 39 | [23 prompts](section-25-spring-boot-project-with-copilot/prompts.md) |
-| [26. Next Steps](section-26-next-steps) | 1 | [7 prompts](section-26-next-steps/prompts.md) |
+| [26. Next Steps](section-26-next-steps) | 0 | [1 prompt](section-26-next-steps/prompts.md) |
 
 The course is complete: 25 sections with code and prompts.
