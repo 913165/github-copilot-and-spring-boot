@@ -117,5 +117,5 @@ Create BookingServiceTest with JUnit and without Spring: 100 visitors book one p
 ```
 
 ```text
-Two visitors want the last place at the same moment, and book() is not synchronized. Show me in a table with 4 rows what happens: step, Anil, Emma. Maximum 4 words per cell.
+Two visitors want the last place at the same moment, and book() is not synchronized. Show me in a table with 4 rows what happens: step, Alan, Emma. Maximum 4 words per cell.
 ```
