@@ -55,7 +55,7 @@ Turn my sentences into method names of Spring Data. A table with 5 rows: sentenc
 ## 6. Relationships
 
 ```text
-A customer has many orders. Create the entity Customer with id and name and a list of orders. Create the entity ShopOrder with id, item, price and the customer (lazy, required). Customer gets the method addOrder that sets both sides, and saving a customer also saves his orders. Create CustomerRepository, and StartData: only if there is no customer, save Priya with a Lamp 1200 and a Chair 3400, and Oscar with a Mug 250. Create CustomerController: /customers returns all customers directly as entities.
+A customer has many orders. Create the entity Customer with id and name and a list of orders. Create the entity ShopOrder with id, item, price and the customer (lazy, required). Customer gets the method addOrder that sets both sides, and saving a customer also saves his orders. Create CustomerRepository, and StartData: only if there is no customer, save Paula with a Lamp 1200 and a Chair 3400, and Oscar with a Mug 250. Create CustomerController: /customers returns all customers directly as entities.
 ```
 
 ```text

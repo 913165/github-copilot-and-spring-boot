@@ -17,7 +17,7 @@ public class StartData implements ApplicationRunner {
     public void run(ApplicationArguments args) {
         if (cards.count() == 0) {
             cards.saveAll(List.of(
-                    new GiftCard("A100", "Harish", 1000),
+                    new GiftCard("A100", "Howard", 1000),
                     new GiftCard("B200", "Molly", 1000)));
         }
     }

@@ -16,12 +16,12 @@ public class StartData implements ApplicationRunner {
     @Override
     public void run(ApplicationArguments args) {
         if (customers.count() == 0) {
-            Customer priya = new Customer("Priya");
-            priya.addOrder(new ShopOrder("Lamp", 1200));
-            priya.addOrder(new ShopOrder("Chair", 3400));
+            Customer paula = new Customer("Paula");
+            paula.addOrder(new ShopOrder("Lamp", 1200));
+            paula.addOrder(new ShopOrder("Chair", 3400));
             Customer oscar = new Customer("Oscar");
             oscar.addOrder(new ShopOrder("Mug", 250));
-            customers.saveAll(List.of(priya, oscar));
+            customers.saveAll(List.of(paula, oscar));
         }
     }
 }
