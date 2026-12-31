@@ -31,7 +31,7 @@ class MonthCountTest {
                         LocalDateTime.of(2027, 1, 5, 9, 0)),
                 new Visit("Noah", "Kim",
                         LocalDateTime.of(2027, 1, 20, 9, 0)),
-                new Visit("Mia", "Patel",
+                new Visit("Mia", "Reed",
                         LocalDateTime.of(2027, 2, 8, 9, 0))
         ));
 
