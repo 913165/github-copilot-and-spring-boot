@@ -77,7 +77,7 @@ In OrderService I can’t see any more, what happens after an order. Draw me a s
 ## 7. Messages with Kafka
 
 ```text
-The program city-shop sends OrderPlaced(int number, String customer, String product) as JSON to the Kafka topic orders. Write the second program city-mail, package com.citymail, port 8081, with its own record OrderPlaced and a MailListener for the group mail, which prints: mail to Farah: your Lamp is on the way. The programs must not share classes.
+The program city-shop sends OrderPlaced(int number, String customer, String product) as JSON to the Kafka topic orders. Write the second program city-mail, package com.citymail, port 8081, with its own record OrderPlaced and a MailListener for the group mail, which prints: mail to Clara: your Lamp is on the way. The programs must not share classes.
 ```
 
 ```text

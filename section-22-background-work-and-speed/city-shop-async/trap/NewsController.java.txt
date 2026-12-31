@@ -15,9 +15,9 @@ public class NewsController {
 
     @PostMapping("/news")
     public String news() throws InterruptedException {
-        mailService.sendAll(List.of(new Order(1, "Farah", "Lamp"),
+        mailService.sendAll(List.of(new Order(1, "Fiona", "Lamp"),
                 new Order(2, "Lucas", "Chair"),
-                new Order(3, "Isha", "Kettle")));
+                new Order(3, "Anna", "Kettle")));
         return "news is on the way";
     }
 }
