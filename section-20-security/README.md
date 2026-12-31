@@ -18,12 +18,12 @@ Six small projects. Open each of them in IntelliJ as its own project.
 
 | Project | Lectures | Environment variables |
 |---|---|---|
-| `clinic-security` | 1 to 4 | `CLINIC_PASSWORD_MEERA`, `CLINIC_PASSWORD_BRIAN` |
+| `clinic-security` | 1 to 4 | `CLINIC_PASSWORD_EMILY`, `CLINIC_PASSWORD_BRIAN` |
 | `city-shop-token` | 5 | `SHOP_PASSWORD_LARA`, `SHOP_JWT_SECRET` |
 | `city-shop-github-login` | 6 | `GITHUB_CLIENT_ID`, `GITHUB_CLIENT_SECRET`, `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` |
-| `city-shop-cors` | 7 | `SHOP_PASSWORD_AMIT` |
+| `city-shop-cors` | 7 | `SHOP_PASSWORD_ADAM` |
 | `city-shop-orders` | 8 | `SHOP_PASSWORD_SONIA`, `SHOP_PASSWORD_TOM` |
-| `bank` | 9 | `BANK_JWT_SECRET`, `BANK_PASSWORD_VIKRAM`, `BANK_PASSWORD_CLAIRE`, `BANK_PASSWORD_NINA` |
+| `bank` | 9 | `BANK_JWT_SECRET`, `BANK_PASSWORD_VICTOR`, `BANK_PASSWORD_CLAIRE`, `BANK_PASSWORD_NINA` |
 
 There is no password in the code. So a program only starts, when its environment variables are set. In IntelliJ: Run, Edit Configurations, Environment variables. Choose your own values. A `JWT_SECRET` needs 32 characters or more. The tests bring their own values.
 

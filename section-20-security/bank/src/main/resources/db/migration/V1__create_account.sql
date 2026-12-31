@@ -4,4 +4,4 @@ CREATE TABLE account (
     balance INT NOT NULL CHECK (balance >= 0)
 );
 
-INSERT INTO account VALUES (1, 'vikram', 5000), (2, 'claire', 800);
+INSERT INTO account VALUES (1, 'victor', 5000), (2, 'claire', 800);

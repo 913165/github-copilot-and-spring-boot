@@ -55,9 +55,9 @@ public class SecurityConfig {
 
     @Bean
     UserDetailsService userDetailsService(
-            @Value("${shop.password.amit}") String password,
+            @Value("${shop.password.adam}") String password,
             PasswordEncoder encoder) {
-        return new InMemoryUserDetailsManager(User.withUsername("amit")
+        return new InMemoryUserDetailsManager(User.withUsername("adam")
                 .password(encoder.encode(password))
                 .roles("USER")
                 .build());

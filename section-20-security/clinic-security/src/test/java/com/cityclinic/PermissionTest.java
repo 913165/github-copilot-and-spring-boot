@@ -28,11 +28,11 @@ class PermissionTest {
 
     @ParameterizedTest
     @CsvSource({
-        "nobody, -, GET, /visits?doctor=meera, 401",
-        "meera, DOCTOR, GET, /visits?doctor=meera, 200",
-        "meera, DOCTOR, GET, /visits?doctor=carter, 403",
-        "brian, RECEPTION, GET, /visits?doctor=meera, 200",
-        "meera, DOCTOR, DELETE, /visits/1, 403",
+        "nobody, -, GET, /visits?doctor=emily, 401",
+        "emily, DOCTOR, GET, /visits?doctor=emily, 200",
+        "emily, DOCTOR, GET, /visits?doctor=carter, 403",
+        "brian, RECEPTION, GET, /visits?doctor=emily, 200",
+        "emily, DOCTOR, DELETE, /visits/1, 403",
         "brian, RECEPTION, DELETE, /visits/1, 204"
     })
     void permissions(String who, String role, String method,

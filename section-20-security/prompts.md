@@ -15,13 +15,13 @@ Add Spring Security to the clinic: the starter for the program, and the starter 
 ## 2. Your First Login
 
 ```text
-Write SecurityConfig for the clinic, with form login and http basic. The start page is open, everything else needs a login. Two users in the memory: lucy and dev, with the passwords from the settings clinic.password.lucy and clinic.password.dev. Do not switch off CSRF. Do not write a password into the code. Do not use old methods like and() or authorizeRequests. Do not open anything that I have not named.
+Write SecurityConfig for the clinic, with form login and http basic. The start page is open, everything else needs a login. Two users in the memory: lucy and ben, with the passwords from the settings clinic.password.lucy and clinic.password.ben. Do not switch off CSRF. Do not write a password into the code. Do not use old methods like and() or authorizeRequests. Do not open anything that I have not named.
 ```
 
 ## 3. Users and Passwords in the Database
 
 ```text
-Move the users into the database. V2__create_app_user.sql with username (unique), password and role, the entity AppUser, AppUserRepository, a UserDetailsService in the class ClinicUsers, and SecurityConfig with BCrypt (no more users in the memory). StaffData creates meera (DOCTOR) and brian (RECEPTION) at the first start, with passwords from the settings.
+Move the users into the database. V2__create_app_user.sql with username (unique), password and role, the entity AppUser, AppUserRepository, a UserDetailsService in the class ClinicUsers, and SecurityConfig with BCrypt (no more users in the memory). StaffData creates emily (DOCTOR) and brian (RECEPTION) at the first start, with passwords from the settings.
 ```
 
 ```text
@@ -35,7 +35,7 @@ The permissions of my clinic. A doctor sees only his own list of visits (his use
 ```
 
 ```text
-Here is my permission table. Write PermissionTest from it, one @ParameterizedTest with @CsvSource, one row for each line. nobody, list of meera: 401. meera, list of meera: 200. meera, list of carter: 403. brian, list of meera: 200. meera, cancel visit 1: 403. brian, cancel visit 1: 204.
+Here is my permission table. Write PermissionTest from it, one @ParameterizedTest with @CsvSource, one row for each line. nobody, list of emily: 401. emily, list of emily: 200. emily, list of carter: 403. brian, list of emily: 200. emily, cancel visit 1: 403. brian, cancel visit 1: 204.
 ```
 
 ## 5. Tokens with JWT
@@ -93,5 +93,5 @@ You are the red team. You do not see the code, only the rules: login with a toke
 ```
 
 ```text
-My red team has a list of attacks. Write BankAttackTest for it, one test method for each attack. For attack 2: ten transfers of 1000 rupees at the same moment with a balance of 5000, exactly 5 get 204, 5 get 409, the balance is 0. Before each test, vikram has 5000 rupees and claire has 800.
+My red team has a list of attacks. Write BankAttackTest for it, one test method for each attack. For attack 2: ten transfers of 1000 rupees at the same moment with a balance of 5000, exactly 5 get 204, 5 get 409, the balance is 0. Before each test, victor has 5000 rupees and claire has 800.
 ```

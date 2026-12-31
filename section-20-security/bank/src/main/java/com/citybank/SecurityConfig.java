@@ -56,7 +56,7 @@ public class SecurityConfig {
     @Bean
     UserDetailsService users(PasswordEncoder encoder, Environment settings) {
         return new InMemoryUserDetailsManager(
-                user("vikram", "CUSTOMER", encoder, settings),
+                user("victor", "CUSTOMER", encoder, settings),
                 user("claire", "CUSTOMER", encoder, settings),
                 user("nina", "TELLER", encoder, settings));
     }

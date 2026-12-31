@@ -33,7 +33,7 @@ class BankAttackTest {
         db.update("delete from account");
         db.update(
             "insert into account (id, owner, balance) values (?, ?, ?)",
-            1, "vikram", 5000
+            1, "victor", 5000
         );
         db.update(
             "insert into account (id, owner, balance) values (?, ?, ?)",
@@ -56,7 +56,7 @@ class BankAttackTest {
 
     @Test
     void cannotTransferFromAnotherCustomer() {
-        assertEquals(404, transfer("vikram", "CUSTOMER", 2, 1, 100));
+        assertEquals(404, transfer("victor", "CUSTOMER", 2, 1, 100));
     }
 
     @Test
@@ -70,7 +70,7 @@ class BankAttackTest {
                 results.add(executor.submit(() -> {
                     ready.countDown();
                     start.await();
-                    return transfer("vikram", "CUSTOMER", 1, 2, 1000);
+                    return transfer("victor", "CUSTOMER", 1, 2, 1000);
                 }));
             }
             try {
@@ -100,13 +100,13 @@ class BankAttackTest {
 
     @Test
     void cannotTransferMoreThanBalance() {
-        assertEquals(409, transfer("vikram", "CUSTOMER", 1, 2, 5001));
+        assertEquals(409, transfer("victor", "CUSTOMER", 1, 2, 5001));
     }
 
     @Test
     void rejectsInvalidAmounts() {
         for (int amount : new int[] {0, -100, 50001}) {
-            assertEquals(400, transfer("vikram", "CUSTOMER", 1, 2, amount));
+            assertEquals(400, transfer("victor", "CUSTOMER", 1, 2, amount));
         }
     }
 
@@ -119,7 +119,7 @@ class BankAttackTest {
     @Test
     void cannotReadAnotherCustomerAccount() {
         int status = mvc.get().uri("/accounts/2")
-            .with(jwt().jwt(j -> j.subject("vikram"))
+            .with(jwt().jwt(j -> j.subject("victor"))
                 .authorities(new SimpleGrantedAuthority("ROLE_CUSTOMER")))
             .exchange().getResponse().getStatus();
         assertEquals(404, status);

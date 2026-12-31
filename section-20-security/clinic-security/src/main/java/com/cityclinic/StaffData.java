@@ -22,7 +22,7 @@ public class StaffData implements ApplicationRunner {
 
     @Override
     public void run(ApplicationArguments args) {
-        create("meera", "DOCTOR");
+        create("emily", "DOCTOR");
         create("brian", "RECEPTION");
     }
 
