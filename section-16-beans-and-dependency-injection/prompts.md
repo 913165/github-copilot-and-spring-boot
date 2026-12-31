@@ -75,7 +75,7 @@ My log says: Parameter 0 of constructor in com.cityshop.WrapController required 
 ## 6. Your Own Settings Class
 
 ```text
-Create the record ShopSettings with @ConfigurationProperties for the prefix shop: String name, String city, int maxItems with the default 10, List<String> holidays, Duration pickupTime. Create SettingsController: the address /settings returns the ShopSettings. Show me CityShopApplication with @ConfigurationPropertiesScan too, and the lines for application.properties: City Shop, Pune, the holidays Diwali and Christmas, the pickup time 30m.
+Create the record ShopSettings with @ConfigurationProperties for the prefix shop: String name, String city, int maxItems with the default 10, List<String> holidays, Duration pickupTime. Create SettingsController: the address /settings returns the ShopSettings. Show me CityShopApplication with @ConfigurationPropertiesScan too, and the lines for application.properties: City Shop, Pune, the holidays Easter and Christmas, the pickup time 30m.
 ```
 
 ```text
@@ -95,7 +95,7 @@ Compare my two files. Test has: server.port, shop.name, shop.max-items, shop.ope
 ## 8. Case Study: Message Sender
 
 ```text
-Create the record Customer with name and phone. Create the interface MessageSender with void send(String phone, String text). Create ScreenSender, a component for every profile except live: it prints SCREEN, the phone and the text. Create SmsSender, a component only for the profile live: it prints SMS, the phone and the text. Create ReminderService: remind(List<Customer> customers) sends Hello Anita, your order is ready. to every customer and returns how many. Create ReminderController: the address /remind reminds Anita (00000 11111) and Thomas (00000 22222), and returns the text 2 messages sent.
+Create the record Customer with name and phone. Create the interface MessageSender with void send(String phone, String text). Create ScreenSender, a component for every profile except live: it prints SCREEN, the phone and the text. Create SmsSender, a component only for the profile live: it prints SMS, the phone and the text. Create ReminderService: remind(List<Customer> customers) sends Hello Anna, your order is ready. to every customer and returns how many. Create ReminderController: the address /remind reminds Anna (00000 11111) and Thomas (00000 22222), and returns the text 2 messages sent.
 ```
 
 ```text

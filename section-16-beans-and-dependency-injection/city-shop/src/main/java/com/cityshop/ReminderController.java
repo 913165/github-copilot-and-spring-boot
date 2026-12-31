@@ -15,7 +15,7 @@ public class ReminderController {
     @GetMapping("/remind")
     public String remind() {
         List<Customer> customers = List.of(
-                new Customer("Anita", "00000 11111"),
+                new Customer("Anna", "00000 11111"),
                 new Customer("Thomas", "00000 22222"));
         return reminders.remind(customers) + " messages sent";
     }

@@ -12,6 +12,6 @@ public class HelloController {
 
     @GetMapping("/team")
     public String team() {
-        return "Priya and George work today.";
+        return "Paula and George work today.";
     }
 }

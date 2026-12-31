@@ -13,10 +13,10 @@ public class ReminderServiceTest {
         MessageSender sender = (phone, text) -> texts.add(text);
         ReminderService service = new ReminderService(sender);
         List<Customer> customers = List.of(
-                new Customer("Anita", "00000 11111"),
+                new Customer("Anna", "00000 11111"),
                 new Customer("Thomas", "00000 22222"));
 
         assertEquals(2, service.remind(customers));
-        assertEquals("Hello Anita, your order is ready.", texts.get(0));
+        assertEquals("Hello Anna, your order is ready.", texts.get(0));
     }
 }
